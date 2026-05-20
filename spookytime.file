@@ -1,0 +1,1581 @@
+{
+  "modules": [
+    {
+      "name": "Attack Aura",
+      "activated": false,
+      "bind": 82,
+      "settings": {
+        "Дистанция атаки": 3.6,
+        "Дополнительная дистанция": 2.0,
+        "Режим": "SpookyTime",
+        "Цели": {
+          "Голые": true,
+          "Враждебные мобы": false,
+          "Животные": false,
+          "Друзья": false,
+          "Игроки": true
+        },
+        "Только критами": true,
+        "Учитывать ТПС": true,
+        "Умные криты": true,
+        "Бить через стены": false,
+        "Не бить в контейнерах": false,
+        "Не бить когда ешь": true,
+        "Ломать щит": false,
+        "Не отжимать щит": false,
+        "Режим сброса спринта": "Легитный",
+        "Режим коррекции": "Фокусированная",
+        "Выберите режим ESP": "Призраки",
+        "Выберите режим ESP_color": -12689988
+      }
+    },
+    {
+      "name": "Test Deliver",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Укажите ваш Golden-Key": "",
+        "Цена обработки товара": "",
+        "Продавать от (кк)": 1.0
+      }
+    },
+    {
+      "name": "Auto EXP",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Кнопка старта": -1
+      }
+    },
+    {
+      "name": "AutoDMarket",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Ваш коэффициент": 100000.0
+      }
+    },
+    {
+      "name": "Infernal Collector",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Apple Farmer",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Проверка наводки (медленнее)": false
+      }
+    },
+    {
+      "name": "Scaffold",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Ancient Bot",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Check Bypass",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Chorus Farmer",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Mine Farmer",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Дистанция работы": 4.0,
+        "Анархия для сброса": ""
+      }
+    },
+    {
+      "name": "Discord RPC",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Captcha Solver",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Auto Brew",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите зелье": "Сила II"
+      }
+    },
+    {
+      "name": "Shift TAP",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Приседать на кол-во тиков": 1.0
+      }
+    },
+    {
+      "name": "Screen Guard",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "High Jump",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "No Interact",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Функционировать в PVP": true,
+        "Игнорировать все блоки": false,
+        "Обьекты": {
+          "Стойки": true,
+          "Сундуки": false,
+          "Двери": false,
+          "Кнопки": true,
+          "Воронки": false,
+          "Раздатчики": true,
+          "Нотные блоки": true,
+          "Верстаки": true,
+          "Люки": true,
+          "Печки": true,
+          "Калитки": false,
+          "Наковальни": true,
+          "Рычаги": true
+        }
+      }
+    },
+    {
+      "name": "Auc Reissue",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Block Overlay",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Прозрачность заливки": 0.3,
+        "Прозрачность обводки": 0.7
+      }
+    },
+    {
+      "name": "Fast Load",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Air Stuck",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Режим зависания": "Обычный"
+      }
+    },
+    {
+      "name": "No Commands",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Jump Circles",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "No Fall",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Shader Hands",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Изменить цвет рук": true,
+        "Изменить цвет рук_color": -7694081
+      }
+    },
+    {
+      "name": "No Clip",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Animations",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Выберите что анимировать": {
+          "TAB": true,
+          "Открытие инвентаря": true,
+          "Смена перспективы": true,
+          "Чат": true,
+          "Боссбар": true,
+          "Приближение": true
+        }
+      }
+    },
+    {
+      "name": "Water Jump",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "TNT Timer",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "No Velocity",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Режим анти-отбрасывания": "Полу-легитный",
+        "Прыгать в легит": true
+      }
+    },
+    {
+      "name": "Free Look",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Режим активации": "По нажатию",
+        "Кнопка осмотра": 0
+      }
+    },
+    {
+      "name": "Party Group",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "": false,
+        "Добавление метки": -1
+      }
+    },
+    {
+      "name": "Structures",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Info Sounds",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Выберите тип звука": "Тип 3",
+        "Громкость звука": 1.0
+      }
+    },
+    {
+      "name": "Fast Bow",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Скорость выстрела": 2.0
+      }
+    },
+    {
+      "name": "Shader ESP",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите энтити": {
+          "Игроки": true,
+          "Животных": true,
+          "Предметы": true
+        },
+        "Выберите энтити_color": -86,
+        "Режим обводки": "Glow",
+        "Укажите радиус обводки": 8.0,
+        "Наложить оутлайн": true
+      }
+    },
+    {
+      "name": "Trails",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Удаление через [c]": 2.0
+      }
+    },
+    {
+      "name": "TAB Settings",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Максимальное кол-во игроков": 25.0,
+        "Максимальное кол-во колонок": 4.0,
+        "Обозначать себя подсветкой": true,
+        "Отображать пинг текстом": true
+      }
+    },
+    {
+      "name": "Item Helper",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Настройки": "",
+        "Отжимать при выполнении": true,
+        "Отображать время задержки": true,
+        "Предметы": "",
+        "Арбалет": 0,
+        "Плод хоруса": 0,
+        "Золотое яблоко": 0,
+        "Зелье исцеления": 0,
+        "Зачар. яблоко": 0,
+        "Подсвечивание": "",
+        "Подсвечивать при здоровье": 8.0,
+        "Зелье исцеление": false,
+        "Чарка": false,
+        "Гепл": false,
+        "Хорус": false
+      }
+    },
+    {
+      "name": "Hit Color",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Включить цвет покраски": true,
+        "Включить цвет покраски_color": -65536
+      }
+    },
+    {
+      "name": "Anti Hunger",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Particles",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Инициализировать при": {
+          "Бездействии": true,
+          "Движении": true,
+          "Тотеме": true,
+          "Атаке": true,
+          "Крите": false,
+          "Жемчуге": true,
+          "Стреле": true,
+          "Трезубце": true
+        },
+        "Выберите частицу": "Bloom",
+        "Кол-во при атаке": 10.0,
+        "Кол-во при движении": 3.0,
+        "Кол-во при бездействии": 1.0,
+        "Размер частиц": 0.2,
+        "Сила движения частицы": 1.5
+      }
+    },
+    {
+      "name": "Elytra Booster",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Сила ускорения полета": 1.5
+      }
+    },
+    {
+      "name": "Player Boxes",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Ширина бокса игрока": 0.55,
+        "Высота бокса игрока": 1.8,
+        "Отображать игроков": true,
+        "Отображать игроков_color": -1,
+        "Отображать только друзей": true,
+        "Отображать только друзей_color": -937827442
+      }
+    },
+    {
+      "name": "Nuker",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите режим копания": "Шахта ФанТайм",
+        "Устанавливать ротацию": true,
+        "Дистанция копания": 3.0,
+        "Скорость копания": 1.0
+      }
+    },
+    {
+      "name": "Inventory Plus",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Auto Craft",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите предмет": "Кристалл Энда"
+      }
+    },
+    {
+      "name": "Auto Villager",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "": false,
+        "Предмет для покупки": "Золотой слиток"
+      }
+    },
+    {
+      "name": "Auto Potion",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите взрывные зелья": {
+          "Скорость": false,
+          "Исцеление": false,
+          "Огнестойкость": false,
+          "Сила": false
+        },
+        "Бросать при здоровьи": 12.0,
+        "Функционировать в PVP": true
+      }
+    },
+    {
+      "name": "Clan Invest",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Порог инвестирования": 5.0,
+        "Процент инвестиций (%)": 80.0
+      }
+    },
+    {
+      "name": "Clan Upgrade",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Streamer Mode",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Скрываем элементы": {
+          "Логотип": true,
+          "Текст": true,
+          "Скины": true
+        }
+      }
+    },
+    {
+      "name": "Air Jump",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Items Cooldown",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Компенсировать задержку": true,
+        "Функционировать в PVP": true,
+        "Применять задержки на": {
+          "Зелье исцеления": false,
+          "Геплик": false
+        },
+        "Задержка: Зелье исцеления": 18.0,
+        "Задержка: Золотое яблоко": 15.0
+      }
+    },
+    {
+      "name": "Auto Eat",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Поедать при голоде": 16.0
+      }
+    },
+    {
+      "name": "Portal Bypass",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Обходить ТП": false
+      }
+    },
+    {
+      "name": "Trigger Bot",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Таргеты": {
+          "Игроки": true,
+          "Животные": false,
+          "Мобы": false
+        },
+        "Настройки": {
+          "Только критами": true,
+          "Бить через стены": true,
+          "Игнорировать друзей": true,
+          "Иногда миссать": true,
+          "Умные криты": true
+        },
+        "Режим сброса спринта": "Легитный",
+        "Отоброжать ESP при наводке": true
+      }
+    },
+    {
+      "name": "Server Joiner",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите сервер": "SpookyTime",
+        "Укажите номер грифа (1-54)": ""
+      }
+    },
+    {
+      "name": "Chat Helper",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Адаптивная ширина чата": true,
+        "Удалять историю чата": false,
+        "Показывать причину бана": true,
+        "Отображать время отправки": false,
+        "Автоматическое /event delay": true
+      }
+    },
+    {
+      "name": "Projectile Helper",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Помогать с": {
+          "Трезубцем": true,
+          "Луком": true
+        },
+        "Отображение подсказки": true
+      }
+    },
+    {
+      "name": "Predictions",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Выберите предметы": {
+          "Эндер-жемчуг": true,
+          "Трезубцы": true,
+          "Стрелы": true,
+          "Арбалет": true,
+          "Зелья": true
+        }
+      }
+    },
+    {
+      "name": "Potion Combiner",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Spider",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите режим": "Матрикс",
+        "Укажите скорость": 10.0,
+        "Скорость поднятия": 0.3
+      }
+    },
+    {
+      "name": "XRay",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Режим": "Обломки FunTime"
+      }
+    },
+    {
+      "name": "Auto Creeper Farm",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "": false
+      }
+    },
+    {
+      "name": "FarmBuilder",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "": false
+      }
+    },
+    {
+      "name": "Fast Use",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Какие предметы?": {
+          "Пузырьки опыта": true,
+          "Костная мука": true,
+          "Бутылочки": true
+        }
+      }
+    },
+    {
+      "name": "Arrows",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Показывать объекты": {
+          "Игроков": false,
+          "Животных": false
+        },
+        "Отображать друзей": true,
+        "Отображать друзей_color": -937827442,
+        "Размер стрелки": 15.0,
+        "Расстояние от прицела": 40.0
+      }
+    },
+    {
+      "name": "Auto Contract",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Никнейм таргета": ""
+      }
+    },
+    {
+      "name": "Item Release",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите элементы": {
+          "Трезубец": true,
+          "Арбалет": true,
+          "Лук": true
+        }
+      }
+    },
+    {
+      "name": "Auto Respawn",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Время респавна в тиках": 1.0,
+        "Отключать Attack Aura при смерти": true
+      }
+    },
+    {
+      "name": "Eagle Jump",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "No Friend Damage",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Hit Boxes",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Установите размер бокса": 0.3,
+        "Отображать в F3+B": true
+      }
+    },
+    {
+      "name": "No Server Desync",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Auto Auth",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Задержка отправки (тики)": 0.0,
+        "Пароль авторизации": "",
+        "Пароль регистрации": ""
+      }
+    },
+    {
+      "name": "China Hat",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Chunk Animator",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Длительность анимации": 1000.0,
+        "Выберите анимацию": "Снизу",
+        "Выберите интерполяцию": "Равномерно"
+      }
+    },
+    {
+      "name": "World Settings",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Время в мире": "Ночь",
+        "Укажите время в мире": 6.0,
+        "Погода в мире": "Снег",
+        "Настройки тумана": "Не выполнять",
+        "Настройки тумана_color": -1,
+        "Насыщенность игры": 2.0,
+        "Контрастность игры": 1.0,
+        "Начало тумана": 0.5,
+        "Конец тумана": 1.0
+      }
+    },
+    {
+      "name": "Auto Explosion",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Anti Bot",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите сервер": "ReallyWorld"
+      }
+    },
+    {
+      "name": "Crosshair",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Зазор": 1.5,
+        "Длина": 2.5,
+        "Толщина": 1.0,
+        "Адаптивный прицел": false,
+        "Контур прицела": false,
+        "Центральная метка": false
+      }
+    },
+    {
+      "name": "Tape Mouse",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Кнопка мыши для клика": "Правой",
+        "Задержка клика": 1000.0,
+        "Не бить когда ешь": true
+      }
+    },
+    {
+      "name": "Auto Buy",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Режим": "Общий",
+        "Окно автобая": false,
+        "Авто-продажа": true
+      }
+    },
+    {
+      "name": "Auto Totem",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Укажите здоровье": 3.0,
+        "Выберите опции": {
+          "Возвращать предмет": true,
+          "Сначала обычные": true,
+          "Не при еде": false
+        },
+        "Умное перемещение": false
+      }
+    },
+    {
+      "name": "Anti AFK",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Что выполнять?": {
+          "Перезаходить": true,
+          "Прыгать": true,
+          "Писать": true,
+          "Ударять": true
+        },
+        "Обходить FunTime AFK": false
+      }
+    },
+    {
+      "name": "Mine Helper",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите подсвечиваемые руды": {
+          "Алмазная": true,
+          "Редстоуновая": true,
+          "Железная": true,
+          "Лазуритовая": true,
+          "Золотая": true,
+          "Древние": true,
+          "Угольная": true
+        },
+        "Выкидывать мусор": false
+      }
+    },
+    {
+      "name": "Open Walls",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Elytra Manager",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Кнопка свапа": 341,
+        "Кнопка фейера": -97,
+        "Авто Взлёт": false,
+        "Использоваь феерверк при взлёте": false,
+        "Использовать /fly при свапе": false
+      }
+    },
+    {
+      "name": "Sounds Controller",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Громкость производящего звука": 0.2,
+        "Выберите звуки": {
+          "Бросание зелей/опыта": true,
+          "Взрыв Крипера": false,
+          "Взрыв TNT": false,
+          "Наковальни": true,
+          "Выстрел лука": false,
+          "Крик Гаста": false,
+          "Шаги скелета": false,
+          "Звук портала в ад": false,
+          "Ивента": false,
+          "Иссушения": false,
+          "Фантомы": false,
+          "Трезубца": true,
+          "Тотема": false,
+          "Погода": false
+        }
+      }
+    },
+    {
+      "name": "Auto Tool",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "IRC Chat",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Lock Slot",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Функционировать в PVP": true,
+        "Выберите слоты": {
+          "1": false,
+          "2": false,
+          "3": false,
+          "4": false,
+          "5": false,
+          "6": false,
+          "7": false,
+          "8": false,
+          "9": false
+        }
+      }
+    },
+    {
+      "name": "No Camera",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Block ESP",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите цели для подсветки": {
+          "Сундуки": true,
+          "Вагонетка сундук": true,
+          "Варочная стойка": true,
+          "Эндер сундуки": true,
+          "Спавнера": true,
+          "Шалкера": true,
+          "Кровати": true,
+          "Бочки": true,
+          "Раздатчики": true,
+          "Воронки": true
+        }
+      }
+    },
+    {
+      "name": "Render Scale",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Масштаб (%)": 100.0
+      }
+    },
+    {
+      "name": "Hud",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Выберите элементы": {
+          "Активные бинды": true,
+          "Зелья": true,
+          "Активные задержки": true,
+          "Персонал": true,
+          "Ватермарка": true,
+          "Инфо о враге": true,
+          "Предметы": true,
+          "Уведомления": true,
+          "Броня": true,
+          "Инвентарь": true,
+          "Окружение": true
+        }
+      }
+    },
+    {
+      "name": "Click Action",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Добавление друга": -1,
+        "Эндер-жемчуг": -96
+      }
+    },
+    {
+      "name": "Server Helper",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Настройки модуля": "",
+        "Выберите сервер": "FunTime",
+        "Выберите использование": "Легитный",
+        "Отображать NBT-Теги предмета": true,
+        "Игнорировать поставку сферы": true,
+        "Кнопка колеса (Общий)": -1,
+        "Кнопка колеса (Зелья)": -1,
+        "Аукцион помощник": true,
+        "Настройки помощника": {
+          "Помощник по чарам": false,
+          "Сортировать по цене": true
+        },
+        "Фильтры поиска": "",
+        "Фильтр брони по": {
+          "Защите": false,
+          "Аншип": true,
+          "Починке": true,
+          "Подводной ходьбе": true
+        },
+        "Фильтр меча по": {
+          "Остроте": true,
+          "Отдаче": false,
+          "Детекции": true,
+          "Вампиризму": true,
+          "Окислению": true,
+          "Яду": true
+        },
+        "Фильтр кирки по": {
+          "Эффективности": false,
+          "Удаче": true,
+          "Магнит": true,
+          "Починке": true
+        },
+        "Предметы по бинду": "",
+        "Взрывная штучка": -1,
+        "Взрывная палочка": -1,
+        "Взрывная трапка": -1,
+        "Трапка": -1,
+        "Стан": -1,
+        "Ком снега": -1,
+        "Открыть помощник": false,
+        "Авто-божья аура (умная)": false
+      }
+    },
+    {
+      "name": "Removals",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Отключить элементы": {
+          "Эффект тотема": false,
+          "Черные сердца": true,
+          "Огонь": true,
+          "Оверлей лавы": true,
+          "Игроков": false,
+          "Частицы разрушения": true,
+          "Дождь": true,
+          "Тени": true,
+          "Фон в окне": true,
+          "Дым": true,
+          "Текстуры в блоках": true,
+          "Трава": true,
+          "Пузырьки воды": true,
+          "Тайтлы": true,
+          "Боссбар": false,
+          "Плохие эффекты": true,
+          "Тотема": false,
+          "Тряску экрана": true,
+          "Обновления ресурсов": true,
+          "Свечение": true
+        }
+      }
+    },
+    {
+      "name": "Item Scroller",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Задержка перемещения": 50.0
+      }
+    },
+    {
+      "name": "Entity Tags",
+      "activated": true,
+      "bind": 89,
+      "settings": {
+        "Показывать объекты": {
+          "Игроков": true,
+          "Животных": false,
+          "Предметы": true,
+          "Мобов": false
+        },
+        "Отображать броню на игроках": false,
+        "Размер": 0.9,
+        "Отображать зелья": false
+      }
+    },
+    {
+      "name": "Auto Leave",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите режим": "Отключение",
+        "Функционировать при": {
+          "Дистанции": true,
+          "Блокировках": false,
+          "При здоровье": false
+        },
+        "Укажите дистанцию": 25.0,
+        "Порог здоровья": 10.0,
+        "Перезаходить на анархию": true,
+        "Авто-выключение модуля": false,
+        "Зайти снова через [с]": 1.0
+      }
+    },
+    {
+      "name": "Auto Fish",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выкидывать мусор": true,
+        "Режим": "Умный",
+        "Выберите предметы": {
+          "Гнилая плоть": false,
+          "Палки": false,
+          "Нить": false,
+          "Саженец берёзы": false,
+          "Раковина наутилуса": false,
+          "Седло": false,
+          "Кувшинка": false,
+          "Лук": false,
+          "Лосось": false,
+          "Сырая треска": false,
+          "Рыба-клоун": false,
+          "Иглобрюх": false,
+          "Миска": false,
+          "Кожа": false,
+          "Бутылка воды": false,
+          "Кость": false,
+          "Чернильный мешок": false,
+          "Эндер-кристалл": false,
+          "Натяжной датчик": false
+        }
+      }
+    },
+    {
+      "name": "Free Camera",
+      "activated": false,
+      "bind": 77,
+      "settings": {
+        "Замораживать пакеты в полете": true,
+        "Скорость движения XZ": 1.5,
+        "Скорость движения Y": 1.0
+      }
+    },
+    {
+      "name": "Flight",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите мод": "Обычный",
+        "Скорость по X/Z": 0.1,
+        "Скорость по Y": 0.1
+      }
+    },
+    {
+      "name": "Shulker Preview",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "See Invisibles",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Прозрачность модели": 0.5,
+        "Рисовать руки в инвизе": true
+      }
+    },
+    {
+      "name": "Item Physic",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Уменьшить размер предметов": true
+      }
+    },
+    {
+      "name": "Full Bright",
+      "activated": false,
+      "bind": 79,
+      "settings": {
+        "Выберите режим видения": "Гамма",
+        "Яркость видения": 20.0
+      }
+    },
+    {
+      "name": "Aspect Ratio",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Режим": "4:3",
+        "Соотношение": 1.9
+      }
+    },
+    {
+      "name": "Blink",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Отправлять пакеты при ударе": true,
+        "Время обхода (тики)": 2.0,
+        "Задержка симуляции": 100.0
+      }
+    },
+    {
+      "name": "Gui Move",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Elytra Target",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "No Slot Change",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Auto Swap",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Режим перемещения": "Двойной",
+        "Первый предмет": "Сфера",
+        "Второй предмет": "Тотем",
+        "Кнопка свапа": 96,
+        "Кнопка открытия": -1
+      }
+    },
+    {
+      "name": "Auto GApple",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Уровень здоровья": 16.0
+      }
+    },
+    {
+      "name": "Chest Stealer",
+      "activated": false,
+      "bind": 72,
+      "settings": {
+        "Режим использования": "Vanilla",
+        "Отключить хитбоксы": true,
+        "Авто-закрытие": true
+      }
+    },
+    {
+      "name": "Auto Armor",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Не в движении": true
+      }
+    },
+    {
+      "name": "No Fluids",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Отключить рендер": {
+          "Лавы": false,
+          "Воды": false
+        }
+      }
+    },
+    {
+      "name": "Info Spoofer",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Спуфить в scoreboard": {
+          "Ранг": true,
+          "Монеты": true,
+          "Токены": true
+        },
+        "Кол-во монет": "",
+        "Кол-во токенов": "",
+        "Выберите привилегию": "Игрок",
+        "Test": false
+      }
+    },
+    {
+      "name": "Auto Accept",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Принимать что/куда?": {
+          "В командные дуэли": true,
+          "В клан": true,
+          "Телепортации": true
+        },
+        "Принимать только друзей": true
+      }
+    },
+    {
+      "name": "Auto Dodge",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите цели": {
+          "Трезубцы/стрелы": true,
+          "Дебафы": false
+        }
+      }
+    },
+    {
+      "name": "No Push",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Игнорировать": {
+          "Энтити": true,
+          "Блоки": true,
+          "Граница": true,
+          "Удочки": true,
+          "Воду": true
+        }
+      }
+    },
+    {
+      "name": "Name Protect",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Защищать": {
+          "Никнейм": true,
+          "Друзья": true,
+          "Анархия в табе": true
+        },
+        "Ваш защищенный никнейм": "Protected",
+        "Ваша защищенная анархия": ""
+      }
+    },
+    {
+      "name": "No Sneak",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Action Tracker",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Уведомлять о": {
+          "Исп. зелий": true,
+          "Исп. предметов": true,
+          "Потери тотема": true
+        },
+        "Игнорировать друзей": true
+      }
+    },
+    {
+      "name": "No Delay",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "Анти-задержка на": {
+          "Ставку блоков": false,
+          "Прыжки": true
+        }
+      }
+    },
+    {
+      "name": "Water Speed",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Режим использования": "ФанТайм"
+      }
+    },
+    {
+      "name": "No Slow Down",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите сервер": "ФанТайм Арбалет"
+      }
+    },
+    {
+      "name": "Safe Walk",
+      "activated": false,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Speed",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Выберите режим": "Коллизия",
+        "Скорость": 0.66
+      }
+    },
+    {
+      "name": "No Collision",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Отключить коллизию на": {
+          "Песок душ": false,
+          "Паутину": false,
+          "Ягоды": true,
+          "Пузырьки": false,
+          "Мед": false,
+          "Лёд": false,
+          "Слизь": false
+        }
+      }
+    },
+    {
+      "name": "Auto Sprint",
+      "activated": true,
+      "bind": 0,
+      "settings": {}
+    },
+    {
+      "name": "Swing Animation",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Работать с AttackAura": true,
+        "Прокручивать вокруг оси": false,
+        "Выберите мод": "Мод 1",
+        "Руки для прокручивания": {
+          "Основная": true,
+          "Вторая": false
+        },
+        "Угол": 100.0,
+        "Сила взмаха": 8.0,
+        "Плавность взмаха": 11.0,
+        "Скорость прокрута": 1.5
+      }
+    },
+    {
+      "name": "Fast Break",
+      "activated": false,
+      "bind": 0,
+      "settings": {
+        "Скорость копания": 0.5,
+        "Ускорять в воздухе": true
+      }
+    },
+    {
+      "name": "View Model",
+      "activated": true,
+      "bind": 0,
+      "settings": {
+        "": false,
+        "Размер правой руки": 0.82,
+        "Правая рука – X": -0.1,
+        "Правая рука – Y": 0.0,
+        "Правая рука – Z": 0.0,
+        "Размер левой руки": 0.8,
+        "Левая рука – X": 0.1,
+        "Левая рука – Y": 0.0,
+        "Левая рука – Z": 0.0
+      }
+    }
+  ],
+  "draggables": [
+    {
+      "name": "Активные бинды",
+      "x": 779.5,
+      "y": 408.5,
+      "settings": {
+        "Бинды из Render": true
+      }
+    },
+    {
+      "name": "Персонал",
+      "x": 1219.7148,
+      "y": 0.0,
+      "settings": {
+        "Показывать из списка": true
+      }
+    },
+    {
+      "name": "Ватермарка",
+      "x": 559.66406,
+      "y": 3.0,
+      "settings": {
+        "Показывать лого": true,
+        "Показывать профиль": true,
+        "Показывать FPS": true,
+        "Показывать пинг": true,
+        "Показывать время": true,
+        "Показывать координаты": true,
+        "Показывать TPS": true,
+        "Показывать BPS": true,
+        "Позиция": "Середина",
+        "Делить строки": true
+      }
+    },
+    {
+      "name": "Зелья",
+      "x": 3.0,
+      "y": 347.0,
+      "settings": {
+        "Режим": "Боковой",
+        "Выделять негативные": true
+      }
+    },
+    {
+      "name": "Активные задержки",
+      "x": 169.5,
+      "y": 185.0,
+      "settings": {
+        "Режим": "Иконками",
+        "Показывать количество": true
+      }
+    },
+    {
+      "name": "Инфо о враге",
+      "x": 588.75,
+      "y": 478.5,
+      "settings": {
+        "Улучшить тени": true,
+        "Рисовать предметы": true,
+        "Показывать количество": true,
+        "Рисовать броню": true,
+        "Показывать прочность": true
+      }
+    },
+    {
+      "name": "Предметы",
+      "x": 164.5,
+      "y": 331.0,
+      "settings": {
+        "Отображать заголовок": false,
+        "Отображать количество": true,
+        "Отображать кнопку": true
+      }
+    },
+    {
+      "name": "Инвентарь",
+      "x": 576.0,
+      "y": 575.5,
+      "settings": {
+        "Показывать количество": true,
+        "Показывать пустые слоты": true
+      }
+    },
+    {
+      "name": "Уведомления",
+      "x": 567.0,
+      "y": 403.5,
+      "settings": {
+        "Улучшить тени": false
+      }
+    },
+    {
+      "name": "Окружение",
+      "x": 1051.0,
+      "y": 147.0,
+      "settings": {
+        "Игроков": "3",
+        "Показывать броню": true
+      }
+    }
+  ]
+}
